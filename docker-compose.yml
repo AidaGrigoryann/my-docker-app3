@@ -7,7 +7,7 @@ services:
     depends_on:
       - mongo
     environment:
-      - MONGO_URL=mongodb://mongo:27017/testdb
+      - MONGO_URL=mongodb://mongo:pLkhRsqHqDEtapHVtRfVFokZTWeQNUuIb@containers-us-west-1.railway.app:XXXXX/mydbname?authSource=admin
 
   mongo:
     image: mongo:6
